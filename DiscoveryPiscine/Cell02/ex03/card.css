@@ -1,0 +1,74 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html, body {
+	height: 100%;
+	width: 100%;
+}
+
+main {
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: black;
+}
+
+h1 {
+	position: absolute;
+	font-size: 1rem;
+	padding: 5px 0 0 5px;
+}
+
+p {
+	display: flex;
+	justify-content: center;
+}
+
+table {
+	padding: 0px;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	gap: 25px;
+	width: 300px;
+	padding: 5px;
+	background-color: #780606;
+	border-radius: 20px;
+	border: 1px solid black;
+	box-shadow: 9px 9px 20px rgba(120, 6, 6, 0.3);
+}
+
+.profile-img  {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 300px;
+	max-width: 100%;
+	object-fit: cover;
+	border-radius: 15px;
+	border: 1px solid black;
+}
+
+.icons {
+	display: flex;
+	gap: 15px;
+	align-items: start;
+}
+
+.icons img {
+	max-height: 25px;
+	max-width: 25px;
+}
+
+button {
+	border-radius: 10px;
+	background-color: black;
+	cursor: pointer;
+	padding: 5px 10px 5px 10px;
+	color: #780606;

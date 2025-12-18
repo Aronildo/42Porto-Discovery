@@ -1,0 +1,28 @@
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+}
+
+main {
+	display: flex;
+	height: 100%;
+	width: 100%;
+}
+
+.left {
+	display: flex;
+	flex: 1;
+	justify-content: center;
+	align-items: center;
+	background-color: red;
+}
+
+.right {
+	display: flex;
+	flex: 1;
+	justify-content: center;
+	align-items: center;
+	background-color: blue;
+}
+

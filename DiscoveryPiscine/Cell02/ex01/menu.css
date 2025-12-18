@@ -1,0 +1,48 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html, body {
+	height: 100%;
+}
+
+main {
+	display: flex;
+	height: 100%;
+	width: 100%;
+}
+
+nav {
+	position: relative;
+	width: 100%;
+}
+
+details {
+	position: relative;
+}
+
+summary {
+	list-style: none;
+	cursor: pointer;
+	background-color: grey;
+	color: white;
+	padding: 10px 30px;
+	border-radius: 3px;
+}
+
+.dropdown {
+	position: absolute;
+	top: 100%;
+	display: none;
+	background-color: grey;
+	min-height: 100px;
+	width: 100%;
+	border-radius: 3px;
+	z-index: 10;
+}
+
+details[open] .dropdown {
+	display: block;
+}
