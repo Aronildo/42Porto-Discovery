@@ -1,0 +1,32 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html, body {
+	height: 100%;
+}
+
+body {
+	background-color: black;
+}
+
+div {
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+button {
+	height: 50px;
+	width: 150px;
+	color: black;
+	border-radius: 30px;
+	border: 1px solid black;
+}
+
+button:hover {
+	cursor: pointer;
+}
